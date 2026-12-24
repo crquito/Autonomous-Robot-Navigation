@@ -1,0 +1,118 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/WoodenBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/Floor.proto"
+
+WorldInfo {
+  basicTimeStep 16
+}
+Viewpoint {
+  orientation 0.2960669280776821 -0.7922964173439697 -0.5334892324710544 5.0611212108926455
+  position -3.0212601920820195 -2.6595979861581154 4.96280590409564
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+Floor {
+  size 1 1
+}
+DEF BALL Solid {
+  translation 0.2 0 0.04958907983689184
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "red_brick_wall.jpg"
+          ]
+        }
+      }
+      geometry DEF BALL_GEOMETRY Sphere {
+        radius 0.05
+        subdivision 2
+      }
+    }
+  ]
+  boundingObject USE BALL_GEOMETRY
+  physics Physics {
+  }
+  linearVelocity 0 0 -2.4626565986941358e-09
+}
+WoodenBox {
+  translation 0.3 -0.3 0.05
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.4 0 0.05
+  name "wooden box(1)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0 0.4 0.05
+  name "wooden box(2)"
+  size 0.1 0.1 0.1
+}
+E-puck {
+  hidden position_0_0 116.23037285564891
+  hidden position_0_1 99.35426123622452
+  hidden linearVelocity_0 -0.057805872213893196 0.025057759516020156 1.458246200770681e-07
+  hidden angularVelocity_0 -0.0053892257082099005 -0.012432420692824873 1.0653548578390343e-11
+  hidden rotation_1 0 1 0 3.3641393573861507
+  hidden linearVelocity_1 -0.0578680332953576 0.02508470520273951 1.616857758186694e-10
+  hidden angularVelocity_1 -1.2542352577647513 -2.893401630591851 4.3766786231280674e-08
+  hidden rotation_2 0 -0.9999999999999999 0 0.945601647680494
+  hidden linearVelocity_2 -0.057868033396131044 0.025084705244028404 -6.926970108576837e-11
+  hidden angularVelocity_2 -1.2542352367171243 -2.8934016397203 -4.713507528286301e-08
+  translation -0.19087882624247107 0.007811923098878711 -3.193448583408212e-05
+  rotation 0.001088976990551699 -0.00022587111092377366 -0.9999993815554865 -2.732560578584371
+  controller "epuck_avoid_collision"
+}
+DEF WALL_1 Solid {
+  translation 0.47 0.02 0.05
+  rotation 0 0.7071057811833215 0.7071077811883595 3.141592653589793
+  children [
+    DEF WALL_SHAPE Shape {
+      appearance PBRAppearance {
+        baseColor 0.0373541 0 1
+        roughness 0.5
+        metalness 0
+      }
+      geometry Box {
+        size 0.02 0.1 0.98
+      }
+    }
+  ]
+  name "solid(2)"
+  boundingObject USE WALL_SHAPE
+}
+DEF WALL_2 Solid {
+  translation -0.5 0.02 0.04
+  rotation 0 0.707112781261059 0.7071007810611227 -3.141592653589793
+  children [
+    USE WALL_SHAPE
+  ]
+  name "solid(3)"
+  boundingObject USE WALL_SHAPE
+}
+DEF WALL_3 Solid {
+  translation 0 0.52 0.04
+  rotation 0.5773502691896258 0.5773502691896258 0.5773502691896258 2.094399693899575
+  children [
+    USE WALL_SHAPE
+  ]
+  name "solid(4)"
+  boundingObject USE WALL_SHAPE
+}
+DEF WALL_4 Solid {
+  translation -0.01 -0.47 0.05
+  rotation 0.5773502691896258 -0.5773502691896258 -0.5773502691896258 2.0944003061004253
+  children [
+    USE WALL_SHAPE
+  ]
+  name "solid(5)"
+  boundingObject USE WALL_SHAPE
+}

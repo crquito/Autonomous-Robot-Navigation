@@ -1,0 +1,65 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/WoodenBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+  basicTimeStep 16
+}
+Viewpoint {
+  orientation -0.46435124949585077 0.27938796921770154 0.840428628586658 2.2052618860564586
+  position 0.8199756979773086 -1.1364200400970994 1.691978627907858
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  rotation 0 0 1 0.785398
+  floorTileSize 0.25 0.25
+  wallHeight 0.05
+}
+WoodenBox {
+  translation 0.05 -0.5 0.05
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.12 -0.3 0.05
+  name "wooden box(1)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.3 -0.14 0.05
+  name "wooden box(2)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0 -0.1 0.05
+  name "wooden box(3)"
+  size 0.1 0.1 0.1
+}
+E-puck {
+  hidden position_0_0 329.02451672111465
+  hidden position_0_1 459.33755856934823
+  hidden rotation_1 0 1 0 4.102306914775793
+  hidden rotation_2 0 -0.9999999999999999 0 6.220921241104082
+  translation 0.26993327201342066 -0.29198152241691055 -3.19623279935316e-05
+  rotation -0.000699115168763666 -0.0007177780259935038 -0.9999994980162171 1.5444558344627843
+  controller "autonomous_navigation"
+  turretSlot [
+    GPS {
+      children [
+        Compass {
+        }
+      ]
+    }
+  ]
+}
+WoodenBox {
+  translation -0.21 -0.2 0.05
+  name "wooden box(4)"
+  size 0.1 0.1 0.1
+}
